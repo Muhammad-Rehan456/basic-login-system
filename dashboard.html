@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dashboard | MyApp</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      display: flex;
+      background: linear-gradient(135deg, #0f0f0f, #1a1a1a, #2c2c2c);
+      color: #fff;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      width: 250px;
+      background: #1e1e1e;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      border-right: 1px solid #333;
+    }
+
+    .sidebar h2 {
+      font-size: 22px;
+      margin-bottom: 30px;
+      text-align: center;
+      background: linear-gradient(90deg, #43e97b, #38f9d7);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .sidebar a {
+      text-decoration: none;
+      color: #bbb;
+      font-size: 16px;
+      padding: 10px 15px;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+
+    .sidebar a:hover {
+      background: linear-gradient(90deg, #43e97b, #38f9d7);
+      color: #111;
+    }
+
+
+    .main {
+      flex: 1;
+      padding: 30px;
+      overflow-y: auto;
+    }
+
+    .main-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 25px;
+    }
+
+    .main-header h1 {
+      font-size: 28px;
+      background: linear-gradient(90deg, #43e97b, #38f9d7);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .logout-btn {
+      padding: 10px 20px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      background: linear-gradient(90deg, #ff6a6a, #ff4b2b);
+      color: #fff;
+      font-size: 14px;
+      transition: 0.3s;
+    }
+
+    .logout-btn:hover {
+      opacity: 0.9;
+    }
+
+ 
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #222;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card h3 {
+      font-size: 20px;
+      margin-bottom: 10px;
+      color: #43e97b;
+    }
+
+    .card p {
+      font-size: 14px;
+      color: #ccc;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+  
+  <div class="sidebar">
+    <h2>MyApp</h2>
+    <a href="#">🏠 Dashboard</a>
+    <a href="#">👤 Profile</a>
+    <a href="#">⚙️ Settings</a>
+    <a href="#">📊 Analytics</a>
+    <a href="#">📩 Messages</a>
+  </div>
+
+  
+  <div class="main">
+    <div class="main-header">
+      <h1>Welcome <span id="welcome-msg">name</span></h1>
+      <button class="logout-btn">Logout</button>
+    </div>
+
+ 
+    <div class="cards">
+      <div class="card">
+        <h3>Users</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis, corporis!.</p>
+      </div>
+      <div class="card">
+        <h3>Analytics</h3>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Fugit, ipsa?</p>
+      </div>
+      <div class="card">
+        <h3>Messages</h3>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ea, vitae.</p>
+      </div>
+      <div class="card">
+        <h3>Settings</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorum, quia.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>
